@@ -107,7 +107,11 @@ pub fn contents(
     Ok(builder)
 }
 
-impl_builder_nif!("response_builder_status", NifResponseBuilder, status(value: u16));
+impl_builder_nif!(
+    "response_builder_status",
+    NifResponseBuilder,
+    status(value: u16)
+);
 impl_builder_nif!("response_builder_ok", NifResponseBuilder, ok());
 impl_builder_nif!("response_builder_created", NifResponseBuilder, created());
 impl_builder_nif!(
@@ -125,17 +129,49 @@ impl_builder_nif!(
     NifResponseBuilder,
     not_found()
 );
-impl_builder_nif!("response_builder_header", NifResponseBuilder, header(name: String, value: NifStringPattern));
-impl_builder_nif!("response_builder_header_from_provider_state", NifResponseBuilder, header_from_provider_state(name: String, expression: String, value: NifStringPattern));
-impl_builder_nif!("response_builder_content_type", NifResponseBuilder, content_type(value: String));
+impl_builder_nif!(
+    "response_builder_header",
+    NifResponseBuilder,
+    header(name: String, value: NifStringPattern)
+);
+impl_builder_nif!(
+    "response_builder_header_from_provider_state",
+    NifResponseBuilder,
+    header_from_provider_state(name: String, expression: String, value: NifStringPattern)
+);
+impl_builder_nif!(
+    "response_builder_content_type",
+    NifResponseBuilder,
+    content_type(value: String)
+);
 impl_builder_nif!("response_builder_html", NifResponseBuilder, html());
 impl_builder_nif!(
     "response_builder_json_utf8",
     NifResponseBuilder,
     json_utf8()
 );
-impl_builder_nif!("response_builder_body", NifResponseBuilder, body(value: String));
-impl_builder_nif!("response_builder_body2", NifResponseBuilder, body2(body: String, content_type: String));
-impl_builder_nif!("response_builder_json_body", NifResponseBuilder, json_body(body: String));
-impl_builder_nif!("response_builder_body_matching", NifResponseBuilder, body_matching(body: String));
-impl_builder_nif!("response_builder_body_matching2", NifResponseBuilder, body_matching2(body: String, content_type: String));
+impl_builder_nif!(
+    "response_builder_body",
+    NifResponseBuilder,
+    body(value: String)
+);
+impl_builder_nif!(
+    "response_builder_body2",
+    NifResponseBuilder,
+    body2(body: String, content_type: String)
+);
+impl_builder_nif!(
+    "response_builder_json_body",
+    NifResponseBuilder,
+    json_body(body: String)
+);
+impl_builder_nif!(
+    "response_builder_body_matching",
+    NifResponseBuilder,
+    body_matching(body: String)
+);
+impl_builder_nif!(
+    "response_builder_body_matching2",
+    NifResponseBuilder,
+    body_matching2(body: String, content_type: String)
+);

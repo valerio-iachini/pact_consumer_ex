@@ -106,21 +106,69 @@ pub fn contents(
     Ok(builder)
 }
 
-impl_builder_nif!("request_builder_method", NifRequestBuilder, method(value: String));
+impl_builder_nif!(
+    "request_builder_method",
+    NifRequestBuilder,
+    method(value: String)
+);
 impl_builder_nif!("request_builder_get", NifRequestBuilder, get());
 impl_builder_nif!("request_builder_post", NifRequestBuilder, post());
 impl_builder_nif!("request_builder_put", NifRequestBuilder, put());
 impl_builder_nif!("request_builder_delete", NifRequestBuilder, delete());
-impl_builder_nif!("request_builder_path", NifRequestBuilder, path(value: String));
-impl_builder_nif!("request_builder_path_from_provider_state", NifRequestBuilder, path_from_provider_state(expression: String, value: String));
-impl_builder_nif!("request_builder_query_param", NifRequestBuilder, query_param(key: String, value: String));
-impl_builder_nif!("request_builder_header", NifRequestBuilder, header(name: String, value: NifStringPattern));
-impl_builder_nif!("request_builder_header_from_provider_state", NifRequestBuilder, header_from_provider_state(name: String, expression: String, value: NifStringPattern));
-impl_builder_nif!("request_builder_content_type", NifRequestBuilder, content_type(value: String));
+impl_builder_nif!(
+    "request_builder_path",
+    NifRequestBuilder,
+    path(value: String)
+);
+impl_builder_nif!(
+    "request_builder_path_from_provider_state",
+    NifRequestBuilder,
+    path_from_provider_state(expression: String, value: String)
+);
+impl_builder_nif!(
+    "request_builder_query_param",
+    NifRequestBuilder,
+    query_param(key: String, value: String)
+);
+impl_builder_nif!(
+    "request_builder_header",
+    NifRequestBuilder,
+    header(name: String, value: NifStringPattern)
+);
+impl_builder_nif!(
+    "request_builder_header_from_provider_state",
+    NifRequestBuilder,
+    header_from_provider_state(name: String, expression: String, value: NifStringPattern)
+);
+impl_builder_nif!(
+    "request_builder_content_type",
+    NifRequestBuilder,
+    content_type(value: String)
+);
 impl_builder_nif!("request_builder_html", NifRequestBuilder, html());
 impl_builder_nif!("request_builder_json_utf8", NifRequestBuilder, json_utf8());
-impl_builder_nif!("request_builder_body", NifRequestBuilder, body(value: String));
-impl_builder_nif!("request_builder_body2", NifRequestBuilder, body2(body: String, content_type: String));
-impl_builder_nif!("request_builder_json_body", NifRequestBuilder, json_body(body: NifJsonPattern));
-impl_builder_nif!("request_builder_body_matching", NifRequestBuilder, body_matching(body: NifStringPattern));
-impl_builder_nif!("request_builder_body_matching2", NifRequestBuilder, body_matching2(body: NifStringPattern, content_type: String));
+impl_builder_nif!(
+    "request_builder_body",
+    NifRequestBuilder,
+    body(value: String)
+);
+impl_builder_nif!(
+    "request_builder_body2",
+    NifRequestBuilder,
+    body2(body: String, content_type: String)
+);
+impl_builder_nif!(
+    "request_builder_json_body",
+    NifRequestBuilder,
+    json_body(body: NifJsonPattern)
+);
+impl_builder_nif!(
+    "request_builder_body_matching",
+    NifRequestBuilder,
+    body_matching(body: NifStringPattern)
+);
+impl_builder_nif!(
+    "request_builder_body_matching2",
+    NifRequestBuilder,
+    body_matching2(body: NifStringPattern, content_type: String)
+);

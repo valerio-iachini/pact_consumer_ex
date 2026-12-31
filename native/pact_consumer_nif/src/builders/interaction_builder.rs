@@ -100,9 +100,33 @@ pub fn build_v4(builder: NifInteractionBuilder) -> NifResult<NifInteraction> {
     })
 }
 
-impl_builder_nif!("interaction_builder_with_key", NifInteractionBuilder, with_key(key: String));
-impl_builder_nif!("interaction_builder_pending", NifInteractionBuilder, pending(value: bool));
-impl_builder_nif!("interaction_builder_given", NifInteractionBuilder, given(value: String));
-impl_builder_nif!("interaction_builder_comment", NifInteractionBuilder, comment(value: String));
-impl_builder_nif!("interaction_builder_test_name", NifInteractionBuilder, test_name(value: String));
-impl_builder_nif!("interaction_builder_transport", NifInteractionBuilder, transport(name: String));
+impl_builder_nif!(
+    "interaction_builder_with_key",
+    NifInteractionBuilder,
+    with_key(key: String)
+);
+impl_builder_nif!(
+    "interaction_builder_pending",
+    NifInteractionBuilder,
+    pending(value: bool)
+);
+impl_builder_nif!(
+    "interaction_builder_given",
+    NifInteractionBuilder,
+    given(value: String)
+);
+impl_builder_nif!(
+    "interaction_builder_comment",
+    NifInteractionBuilder,
+    comment(value: String)
+);
+impl_builder_nif!(
+    "interaction_builder_test_name",
+    NifInteractionBuilder,
+    test_name(value: String)
+);
+impl_builder_nif!(
+    "interaction_builder_transport",
+    NifInteractionBuilder,
+    transport(name: String)
+);

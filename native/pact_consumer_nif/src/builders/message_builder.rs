@@ -83,9 +83,33 @@ pub fn build(builder: NifMessageInteractionBuilder) -> NifResult<NifInteraction>
     })
 }
 
-impl_builder_nif!("message_builder_with_key", NifMessageInteractionBuilder, with_key(key: String));
-impl_builder_nif!("message_builder_pending", NifMessageInteractionBuilder, pending(value: bool));
-impl_builder_nif!("message_builder_given", NifMessageInteractionBuilder, given(value: String));
-impl_builder_nif!("message_builder_comment", NifMessageInteractionBuilder, comment(value: String));
-impl_builder_nif!("message_builder_test_name", NifMessageInteractionBuilder, test_name(name: String));
-impl_builder_nif!("message_builder_json_body", NifMessageInteractionBuilder, json_body(body: NifJsonPattern));
+impl_builder_nif!(
+    "message_builder_with_key",
+    NifMessageInteractionBuilder,
+    with_key(key: String)
+);
+impl_builder_nif!(
+    "message_builder_pending",
+    NifMessageInteractionBuilder,
+    pending(value: bool)
+);
+impl_builder_nif!(
+    "message_builder_given",
+    NifMessageInteractionBuilder,
+    given(value: String)
+);
+impl_builder_nif!(
+    "message_builder_comment",
+    NifMessageInteractionBuilder,
+    comment(value: String)
+);
+impl_builder_nif!(
+    "message_builder_test_name",
+    NifMessageInteractionBuilder,
+    test_name(name: String)
+);
+impl_builder_nif!(
+    "message_builder_json_body",
+    NifMessageInteractionBuilder,
+    json_body(body: NifJsonPattern)
+);

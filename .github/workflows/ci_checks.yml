@@ -34,13 +34,9 @@ jobs:
         with:
           elixir-version: 1.16
           otp-version: 26
-      - name: Install pact-plugin-cli
-        run: |
-          curl -fsSL https://raw.githubusercontent.com/pact-foundation/pact-plugins/main/scripts/install-plugin-cli.sh | bash
-          echo "$HOME/.pact/bin" >> $GITHUB_PATH
+      - uses: pact-foundation/pact-cli@v1.0.1
       - name: Install Pact CSV plugin
-        run: |
-          pact-plugin-cli install csv
+        run: pact plugin install csv 
       - name: Install dependencies
         run: mix deps.get
       - name: Format Check
